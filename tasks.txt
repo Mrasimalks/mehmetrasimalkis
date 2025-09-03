@@ -1,0 +1,3 @@
+[X] Alışveriş yap
+[ ] Ders çalış
+[ ] Spor yap
